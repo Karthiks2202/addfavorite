@@ -1,0 +1,149 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #141414;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #e50914;
+}
+
+/* Home Container */
+.home-container {
+  padding: 20px;
+}
+
+.home-title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Movies Grid */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Movie Card */
+.movie-card {
+  background: #222;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.movie-card-content {
+  padding: 15px;
+}
+
+.movie-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.movie-card p {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.fav-btn,
+.remove-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.fav-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.fav-btn:hover {
+  background-color: #218838;
+}
+
+.remove-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.remove-btn:hover {
+  background-color: #c82333;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.empty-state h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: #aaa;
+}
+
+/* Favorites Page */
+.favorites-container {
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .movie-card img {
+    height: 250px;
+  }
+}
